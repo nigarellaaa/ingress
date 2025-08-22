@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="21">
+      <module name="oca42.oca42.main" target="21" />
+      <module name="oca42.oca42.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_STRING" value="-parameters" />
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="com.xcompany.oca42" options="-parameters" />
+      <module name="com.xcompany.oca42.main" options="-parameters" />
+      <module name="com.xcompany.oca42.test" options="-parameters" />
+    </option>
+  </component>
+</project>
